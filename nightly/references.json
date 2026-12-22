@@ -37,9 +37,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-11-03 06:39:27 +0000",
-      "hash" : "6a98084e4a21b04504c034dfc640e35e32ab9854",
-      "title" : "Auto merge of #165375 - JonathanBrouwer:rollup-TB0TYng, r=JonathanBrouwer"
+      "date" : "2026-12-22 09:00:39 +0000",
+      "hash" : "df51ae0817a8e07181fc6314bd92d6d50b07ac6d",
+      "title" : "Auto merge of #167038 - ZuseZ4:balance-cgus, r=saethlin"
     }
   },
   "type" : "branch",
